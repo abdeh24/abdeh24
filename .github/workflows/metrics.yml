@@ -2,7 +2,7 @@ name: Metrics
 
 on:
   # Update automatically every day at midnight
-  schedule: [{cron: "0 0 * * *"}]
+  schedule: [{cron: "0 0 */30 * *"}]
   # Allow manual workflow triggers
   workflow_dispatch:
   # Run on pushes to the main/master branch
